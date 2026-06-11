@@ -1,0 +1,5 @@
+.last_shown
+news.html
+logs/
+__pycache__/
+*.pyc

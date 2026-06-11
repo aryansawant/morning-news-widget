@@ -1,0 +1,17 @@
+{
+  "morning_start_hour": 6,
+  "morning_end_hour": 10,
+  "headlines_per_feed": 5,
+  "feeds": [
+    {"name": "AP Politics",    "url": "https://feeds.apnews.com/rss/politics",                      "category": "Politics"},
+    {"name": "NPR Politics",   "url": "https://feeds.npr.org/1014/rss.xml",                         "category": "Politics"},
+    {"name": "Politico",       "url": "https://rss.politico.com/politics-news.xml",                 "category": "Politics"},
+    {"name": "The Verge AI",   "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "category": "AI"},
+    {"name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/",                  "category": "AI"},
+    {"name": "MIT Tech Review","url": "https://www.technologyreview.com/feed/",                     "category": "AI"},
+    {"name": "Pitchfork",      "url": "https://pitchfork.com/feed/feed-news/rss",                   "category": "Music"},
+    {"name": "Rolling Stone",  "url": "https://www.rollingstone.com/music/music-news/feed/",        "category": "Music"},
+    {"name": "NDTV India",     "url": "https://feeds.feedburner.com/ndtvnews-top-stories",          "category": "India"},
+    {"name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "category": "India"}
+  ]
+}
